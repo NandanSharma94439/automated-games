@@ -1,31 +1,72 @@
-# Computer Vision Game Automation Suite
+# 🎮 Automated Games
 
-A collection of Python-based computer vision automation projects demonstrating real-time screen analysis, object detection, and automated gameplay assistance using OpenCV.
+A collection of Python-based games developed to demonstrate programming logic, automation, and interactive gameplay using Python libraries.
 
-## Projects Included
-- Asphalt 8 Airborne Automation
-- Minecraft Vision Assistant
-- Need for Speed Vision Assistant
-- Subway Surfers Automation
-- Traffic Rider Assistant
-- Karate Pose Detection
+---
 
-## Technologies
+## 📌 Overview
+
+This project contains multiple game implementations designed to improve problem-solving skills and explore game development concepts.
+
+---
+
+## ✨ Features
+
+- Multiple games
+- Interactive gameplay
+- Automation logic
+- Modular implementation
+
+---
+
+## 🛠 Tech Stack
+
 - Python
-- OpenCV
-- NumPy
-- PyAutoGUI
+- Pygame
 
-## Highlights
-- Real-time frame processing
-- Template matching and feature detection
-- Automated keyboard interactions
-- Modular project structure
+---
 
-## Repository Structure
+## 📂 Project Structure
+
 ```
-games_cv/
-integrated_cv_games/
-README.md
-requirements.txt
+Automated_Games/
+│
+├── games/
+├── assets/
+├── main.py
+├── requirements.txt
+└── README.md
 ```
+
+---
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/NandanSharma94439/automated-games.git
+
+cd automated-games
+
+pip install -r requirements.txt
+
+python main.py
+```
+
+---
+
+## 📈 Future Improvements
+
+- Additional games
+- AI opponents
+- Improved graphics
+- Multiplayer support
+
+---
+
+## 👨‍💻 Author
+
+Nandan Sharma
+
+## 📄 License
+
+MIT License
